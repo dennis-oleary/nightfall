@@ -1,0 +1,15 @@
+# Changelog
+
+## Build 7
+- Controller A/B buttons now work on the "update downloaded" install prompt (previously only the remote's Select button worked).
+- The update screen itself can now be fixed through automatic updates.
+
+## Build 6 (app reinstall)
+- Fixed the game freezing and being closed by Android after pressing Home or when the screensaver started.
+- Fixed reopening the game from the home screen sometimes closing it.
+
+## Build 5
+- The title screen shows the build number in the bottom-right corner.
+
+## Build 4 (first release)
+- First downloadable release with automatic updates on launch.
