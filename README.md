@@ -37,6 +37,20 @@ You only do this once. After that, the game keeps itself up to date.
 
 Find **Nightfall: Outpost** in your apps row (or **Settings** > **Apps** if your home screen doesn't show it) and launch it. Connect a controller and press **A** to join.
 
+## Online co-op (coming soon)
+
+Online play between two Shields in different homes is in development. It is not in the game yet; this section will be updated with the full steps when it arrives as an automatic update.
+
+How it will work:
+
+- Both Shields use **Tailscale**, a free app that links the two devices over the internet without any router setup.
+- One player picks **Host Online**, the other picks **Join Online** and selects the host. Each player plays on their own TV.
+
+Optional, to get ready now:
+
+1. On the Shield, open the **Google Play Store**, search for **Tailscale** and install it.
+2. Open Tailscale and sign in. The host will send you an invite so both Shields end up on the same Tailscale network.
+
 ## Updates
 
 - The game checks for updates every time it starts. Most updates download and apply automatically in a few seconds.
