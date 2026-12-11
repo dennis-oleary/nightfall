@@ -142,7 +142,7 @@ When your health runs out you go down but can still shoot. A teammate has 30 sec
 
 ## Online co-op
 
-Play together from two homes, each on your own TV and Shield. One player **hosts**, the other **joins**. Both Shields need **build 9 or newer** (shown in the bottom-right corner of the title screen). The game refuses to connect if the builds differ: restart both games so they update.
+Play together from two homes, each on your own TV and Shield. One player **hosts**, the other **joins**. Both Shields need **the same build number** (shown in the bottom-right corner of the title screen). The game refuses to connect if they differ: fully close both games (Settings > Apps > Nightfall: Outpost > Force stop) and open them again so they update.
 
 ### One-time setup: Tailscale
 
