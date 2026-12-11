@@ -1,5 +1,10 @@
 # Changelog
 
+## Build 16
+- New area: Dry Creek Canyon, an outdoor valley through Pretzel Palace's kitchen door (2000), with the Gatehouse and Watchtower outposts, a creek and a plank bridge
+- The Mule: an armored buggy with a turret. One player drives, the other mans the unlimited-ammo turret, and zombies it hits at speed are flattened
+- ZAP! Energy machines in both outposts: 10 points for +100 armor for 60 seconds
+
 ## Build 15
 - Online: if the joining player drops out mid-match, their game keeps trying to get back in for 30 seconds, and they can also restart the game and rejoin the same match with their points, weapons and perks
 - Online: dropped connections are noticed in seconds instead of half a minute
