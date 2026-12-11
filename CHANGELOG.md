@@ -1,5 +1,9 @@
 # Changelog
 
+## Build 9
+- Online co-op: play together on two Shields over Tailscale (LB host, RB join)
+- Change look sensitivity, invert look and button layout from the pause menu and the online lobby
+
 ## Build 8
 - The app now installs on Shields running 32-bit Android (such as the 2019 Shield TV tube)
 - Behind-the-scenes work for online co-op (not switched on yet)
