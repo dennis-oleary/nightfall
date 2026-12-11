@@ -1,5 +1,9 @@
 # Changelog
 
+## Build 17
+- The Mule has engine sound that rises with speed
+- Walk up to the back of the Mule to man the turret (no driver needed); anywhere else to drive
+
 ## Build 16
 - New area: Dry Creek Canyon, an outdoor valley through Pretzel Palace's kitchen door (2000), with the Gatehouse and Watchtower outposts, a creek and a plank bridge
 - The Mule: an armored buggy with a turret. One player drives, the other mans the unlimited-ammo turret, and zombies it hits at speed are flattened
