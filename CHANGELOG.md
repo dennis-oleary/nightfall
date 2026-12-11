@@ -1,5 +1,9 @@
 # Changelog
 
+## Build 11
+- Revive progress bar for the reviver and the downed player
+- Less lag when the map is full of zombies
+
 ## Build 10 (app reinstall)
 - Fixed updates not taking effect on app build 8 (online co-op was missing from the title screen)
 
