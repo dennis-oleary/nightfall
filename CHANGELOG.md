@@ -1,5 +1,9 @@
 # Changelog
 
+## Build 18
+- Mac version: download it from dennis-oleary.github.io/nightfall on a Mac (plays with keyboard and mouse or a controller, and online with a Shield)
+- F11 toggles fullscreen on Mac
+
 ## Build 17
 - The Mule has engine sound that rises with speed
 - Walk up to the back of the Mule to man the turret (no driver needed); anywhere else to drive
