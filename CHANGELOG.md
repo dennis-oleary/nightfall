@@ -1,5 +1,8 @@
 # Changelog
 
+## Build 12
+- Players look like soldiers in their colour instead of capsules, with walking legs, aiming arms and a downed pose
+
 ## Build 11
 - Revive progress bar for the reviver and the downed player
 - Less lag when the map is full of zombies
