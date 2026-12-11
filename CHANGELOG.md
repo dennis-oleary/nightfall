@@ -1,5 +1,10 @@
 # Changelog
 
+## Build 19
+- Driving the Mule uses a chase camera behind the buggy (right stick swings it around) and hides the crosshair and ammo
+- The turret gunner no longer has the shield plate blocking the view, and stands a bit higher
+- The Mule has headlights while someone drives
+
 ## Build 18
 - Mac version: download it from dennis-oleary.github.io/nightfall on a Mac (plays with keyboard and mouse or a controller, and online with a Shield)
 - F11 toggles fullscreen on Mac
