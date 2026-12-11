@@ -1,5 +1,9 @@
 # Changelog
 
+## Build 20
+- Outdoor areas look like the outdoors: a night sky with stars and a moon, lighter fog that fades into the horizon
+- Dry Creek Canyon has stepped canyon walls, distant ridges, boulders and dead trees
+
 ## Build 19
 - Driving the Mule uses a chase camera behind the buggy (right stick swings it around) and hides the crosshair and ammo
 - The turret gunner no longer has the shield plate blocking the view, and stands a bit higher
