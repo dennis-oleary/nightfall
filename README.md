@@ -54,7 +54,8 @@ Survive as many rounds of zombies as you can. Each round brings more zombies, an
 | **Starlight Galleria** | Debris in the bunker's east wall: **1250** | An abandoned mall: escalators up to an upper deck, grind rails, a funbox, a dry fountain, and a mystery crate spot on the deck |
 | **Spin City Records** | Shutter in the mall's south wall: **750** | Rapid Fire |
 | **Kickflip Kicks** | Shutter in the mall's south wall: **750** | Fleet Foot |
-| **Pretzel Palace** | Shutter in the mall's south wall: **750** | Quick Hands |
+| **Pretzel Palace** | Shutter in the mall's south wall: **750** | Quick Hands, and the kitchen's back door to the canyon |
+| **Dry Creek Canyon** | Kitchen door at the back of Pretzel Palace: **2000**, then a service corridor | A big outdoor valley between cliffs: rolling hills, a creek with a plank bridge, the **Gatehouse** outpost near the entrance and the **Watchtower** at the far end. The Mule buggy and ZAP! Energy machines are here |
 | **Hollow Creek High courtyard** | Debris in the yard's south wall: **1250** | Outdoors: a stair set with a handrail, a raised platform, planters, a ledge. Havoc LMG wall weapon and a mystery crate spot |
 | **The Backrooms** | Debris in the yard's west wall: **1500** | A maze of yellow wallpaper and buzzing lights. Zombies come out of its far corners once it's open. Longshot .50 wall weapon deep inside |
 
@@ -63,6 +64,20 @@ Turn on the power in the lab. Most perks and the Forge don't work until you do.
 ### Boarding up doorways
 
 Once you've opened a doorway, you can board it up to slow zombies down: stand in the doorway and **hold X** (keyboard **F**) for a second. It costs **300**. Zombies tear the boards down over time, just like windows, and you can hold **X** to rebuild them for points. You can still shoot through the boards.
+
+### The Mule (canyon buggy)
+
+An armored buggy with a machine-gun turret, parked at the Gatehouse.
+
+- Walk up and press **X** (keyboard **F**): the first player **drives**, the second **mans the turret**. Press **X** again to get out.
+- **Driving:** left stick (keyboard **WASD**) forward/back and steer. The right stick looks around the cab.
+- **Turret:** aim with the right stick (mouse) and fire with **RT** (left mouse). It never runs out of ammo.
+- Zombies hit at speed are flattened, and the driver gets the points.
+- It stays in the canyon. If it flips over, it rights itself once it stops.
+
+### ZAP! Energy
+
+Green vending machines in both canyon outposts. **10 points** buys a can: **+100 armor for 60 seconds**. Armor soaks up damage before your health and shows as a blue strip above the health bar.
 
 ### Earning points
 
@@ -122,7 +137,7 @@ Drink up to **4** perks. You lose all of them if you go down.
 | Rapid Fire | 2000 | Spin City Records | Yes | Fire about a third faster |
 | Fleet Foot | 2000 | Kickflip Kicks | Yes | Move 15% faster |
 
-There's no armor in the game. Iron Hide is the way to take more hits, and your health regenerates when you avoid damage for a few seconds.
+For more toughness, Iron Hide raises your health, ZAP! Energy in the canyon gives temporary armor, and your health regenerates when you avoid damage for a few seconds.
 
 ### Power-ups
 
