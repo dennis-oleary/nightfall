@@ -1,5 +1,8 @@
 # Changelog
 
+## Build 10 (app reinstall)
+- Fixed updates not taking effect on app build 8 (online co-op was missing from the title screen)
+
 ## Build 9
 - Online co-op: play together on two Shields over Tailscale (LB host, RB join)
 - Change look sensitivity, invert look and button layout from the pause menu and the online lobby
