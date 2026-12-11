@@ -154,6 +154,7 @@ Tailscale is a free app that links the two Shields over the internet, with no ro
 
 1. **Host:** on the title screen press **LB** (keyboard **H**). The screen shows your address, which starts with `100.`. You can also see it in the Tailscale app.
 2. **Joining player:** press **RB** (keyboard **J**) and enter the host's address:
+   - Every part has **3 digits**, so fill shorter parts with zeros in front: `100.86.7.12` is entered as `100 . 086 . 007 . 012`.
    - **D-pad left/right** picks a digit, **up/down** changes it.
    - Press **A** to connect.
    - The game remembers the address, so next time just press **A**.
