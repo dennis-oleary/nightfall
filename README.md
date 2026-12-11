@@ -51,6 +51,7 @@ Survive as many rounds of zombies as you can. Each round brings more zombies, an
 | **Bunker** | Starting room | Ranger and Kestrel wall weapons, Quick Hands, Second Wind |
 | **Yard** | Clear the debris: **750** | Breacher wall weapon, Iron Hide, Fleet Foot |
 | **Lab** | Clear the debris: **1000** | Viper wall weapon, Rapid Fire, the Forge, the **power switch** |
+| **Starlight Galleria** | Clear the debris in the bunker's east wall: **1250** | An abandoned mall: escalators up to an upper deck, grind rails, a funbox, a dry fountain, and a mystery crate spot on the deck |
 
 Turn on the power in the lab. Most perks and the Forge don't work until you do.
 
@@ -80,7 +81,7 @@ Ammo for an upgraded (Forged) version of a wall weapon costs 4500.
 
 ### Mystery crate: 950
 
-Gives a random weapon you don't already have. Press **X** to take it before it disappears (10 seconds). The crate starts in one of three spots (bunker, yard or lab), and after a few uses it may move: you get your points back and it reappears in another spot (look for its light beam).
+Gives a random weapon you don't already have. Press **X** to take it before it disappears (10 seconds). The crate starts in one of four spots (bunker, yard, lab or the Galleria deck), and after a few uses it may move: you get your points back and it reappears in another spot (look for its light beam).
 
 | Weapon | Type |
 |---|---|
