@@ -128,19 +128,62 @@ Killed zombies sometimes drop a glowing power-up (at most 4 per round). Walk int
 
 When your health runs out you go down but can still shoot. A teammate has 30 seconds to hold **X** next to you to revive you. If nobody does, you bleed out and come back at the start of the next round with just a pistol. When everyone is down, it's game over.
 
-## Online co-op (coming soon)
+## Online co-op
 
-Online play between two Shields in different homes is in development. It is not in the game yet; this section will be updated with the full steps when it arrives as an automatic update.
+Play together from two homes, each on your own TV and Shield. One player **hosts**, the other **joins**. Both Shields need **build 9 or newer** (shown in the bottom-right corner of the title screen). The game refuses to connect if the builds differ: restart both games so they update.
 
-How it will work:
+### One-time setup: Tailscale
 
-- Both Shields use **Tailscale**, a free app that links the two devices over the internet without any router setup.
-- One player picks **Host Online**, the other picks **Join Online** and selects the host. Each player plays on their own TV.
+Tailscale is a free app that links the two Shields over the internet, with no router setup.
 
-Optional, to get ready now:
+**Both players:**
 
 1. On the Shield, open the **Google Play Store**, search for **Tailscale** and install it.
-2. Open Tailscale and sign in. The host will send you an invite so both Shields end up on the same Tailscale network.
+2. Open Tailscale and sign in (a Google account works). Allow the connection request when Android asks.
+3. Make sure Tailscale shows **Connected**. It keeps running in the background.
+
+**Host:** share your Shield with the other player.
+
+1. On a computer or phone, go to **login.tailscale.com/admin/machines** and sign in with the same account.
+2. Find your Shield in the list, open its **...** menu and choose **Share**.
+3. Send the invite link to the other player.
+
+**Joining player:** open the invite link on your phone or computer, sign in with the same Tailscale account you used on your Shield, and accept. The host's Shield now appears in your Tailscale app.
+
+### Starting a game
+
+1. **Host:** on the title screen press **LB** (keyboard **H**). The screen shows your address, which starts with `100.`. You can also see it in the Tailscale app.
+2. **Joining player:** press **RB** (keyboard **J**) and enter the host's address:
+   - **D-pad left/right** picks a digit, **up/down** changes it.
+   - Press **A** to connect.
+   - The game remembers the address, so next time just press **A**.
+3. When the host's screen says **Your partner has joined!**, the host presses **START**.
+
+### During an online game
+
+- Each player has their own full screen. Split screen is only for players in the same room.
+- **START** opens the pause menu, but the game keeps going for the other player.
+- If either player leaves or the connection drops, both go back to the title screen with a message.
+
+### If it won't connect
+
+- Check that Tailscale says **Connected** on both Shields.
+- Check that the joining player typed the host's `100.x.x.x` address exactly.
+- Check that both games show the same build number. Close and reopen both to update.
+
+## Controls and sensitivity
+
+Each player's controls are saved on their Shield. Change them on the title screen after joining, in the online lobby, or any time from the **pause menu (START)**:
+
+| Button | Setting |
+|---|---|
+| D-pad up / down | Look sensitivity (1 to 10) |
+| D-pad left / right | Button layout: Standard, Tactical, Bumper Jump, Bumper Fire or Southpaw |
+| Y | Invert look up/down |
+
+On a keyboard: arrow keys up/down change sensitivity and **I** inverts look.
+
+**PlayStation controllers** work too. A = Cross, B = Circle, X = Square, Y = Triangle, LB/RB = L1/R1, LT/RT = L2/R2, START = Options.
 
 ## Updates
 
