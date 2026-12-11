@@ -1,5 +1,10 @@
 # Changelog
 
+## Build 15
+- Online: if the joining player drops out mid-match, their game keeps trying to get back in for 30 seconds, and they can also restart the game and rejoin the same match with their points, weapons and perks
+- Online: dropped connections are noticed in seconds instead of half a minute
+- The game-over screen no longer shows the in-game status text behind it
+
 ## Build 14
 - New rooms: Spin City Records, Kickflip Kicks and Pretzel Palace (750 each, off the mall), the Hollow Creek High courtyard (1250, off the yard) and the backrooms maze (1500, off the yard)
 - Perks and wall weapons spread across the map: Rapid Fire, Fleet Foot and Quick Hands moved into the shops; new Havoc LMG (courtyard) and Longshot .50 (backrooms) wall buys
