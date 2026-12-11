@@ -10,6 +10,8 @@ Builds of Nightfall: Outpost for Android TV (NVIDIA Shield).
 
 You only do this once. After that, the game keeps itself up to date.
 
+Works on every NVIDIA Shield TV model, including the 2019 tube-shaped Shield TV. You need about **400 MB** of free space (Settings > Device Preferences > Storage).
+
 ### 1. Install the Downloader app
 
 1. On the Shield, open the **Google Play Store**.
@@ -29,9 +31,10 @@ You only do this once. After that, the game keeps itself up to date.
    https://github.com/dennis-oleary/nightfall/releases/latest/download/NightfallOutpost.apk
    ```
 
-   Or type `github.com/dennis-oleary/nightfall` to open this page in Downloader's browser and select the **NightfallOutpost.apk** link below.
-3. When the download finishes, select **Install**, then **Done**.
-4. Optional: in Downloader, choose **Delete** to remove the installer file and free up space.
+   The link is case-sensitive (capital **N** and **O** in `NightfallOutpost`). Easier: type just `github.com/dennis-oleary/nightfall` to open this page in Downloader's browser, scroll down and select the **NightfallOutpost.apk** link.
+3. The download is about **150 MB**. When it finishes, select **Install**, then **Done**.
+4. If you see **Blocked by Play Protect**, select **More details** > **Install anyway**. Google shows this for apps that don't come from the Play Store.
+5. Optional: in Downloader, choose **Delete** to remove the installer file and free up space.
 
 ### 4. Play
 
@@ -147,7 +150,13 @@ Optional, to get ready now:
 
 ## Troubleshooting
 
-- **"App not installed"**: an older copy signed differently is already installed. Uninstall Nightfall: Outpost (Settings > Apps) and install again.
-- **Updates don't arrive**: make sure the Shield is online when you start the game. If the update check fails, the game simply starts with the version you have.
+- **"There was a problem parsing the package"**: the download is incomplete or the link was mistyped. In Downloader, delete the file and download again; it should be about 150 MB.
+- **"App not installed"**:
+  - Not enough free space: you need about 400 MB free.
+  - An older copy signed differently is already installed: uninstall Nightfall: Outpost (Settings > Apps) and install again.
+  - On builds before 8, the 2019 tube-shaped Shield TV couldn't install the game (`INSTALL_FAILED_NO_MATCHING_ABIS`). Download the latest version.
+- **"Your TV is not allowed to install unknown apps"** or **Install does nothing**: turn on Downloader under Settings > Device Preferences > Security & restrictions > Unknown sources.
+- **Blocked by Play Protect**: select **More details** > **Install anyway**.
+- **Updates don't arrive**: the game only checks when it starts from scratch, and the Shield can keep it running in the background for a long time. Close it fully (Settings > Apps > Nightfall: Outpost > **Force stop**) or restart the Shield, then open it again while online. If the update check fails, the game simply starts with the version you have.
 
 Direct download: [NightfallOutpost.apk](https://github.com/dennis-oleary/nightfall/releases/latest/download/NightfallOutpost.apk)
