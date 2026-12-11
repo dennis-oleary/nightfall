@@ -1,5 +1,9 @@
 # Changelog
 
+## Build 21
+- Sharper picture on Mac and PC: the 3D view renders at the screen's full resolution (crisp edges and readable signs)
+- Windows and Mac share desktop updates
+
 ## Build 20
 - Outdoor areas look like the outdoors: a night sky with stars and a moon, lighter fog that fades into the horizon
 - Dry Creek Canyon has stepped canyon walls, distant ridges, boulders and dead trees
