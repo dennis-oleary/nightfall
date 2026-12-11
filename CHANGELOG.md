@@ -1,5 +1,9 @@
 # Changelog
 
+## Build 8
+- The app now installs on Shields running 32-bit Android (such as the 2019 Shield TV tube)
+- Behind-the-scenes work for online co-op (not switched on yet)
+
 ## Build 7
 - Controller A/B buttons now work on the "update downloaded" install prompt (previously only the remote's Select button worked).
 - The update screen itself can now be fixed through automatic updates.
