@@ -48,12 +48,21 @@ Survive as many rounds of zombies as you can. Each round brings more zombies, an
 
 | Area | How to get in | What's there |
 |---|---|---|
-| **Bunker** | Starting room | Ranger and Kestrel wall weapons, Quick Hands, Second Wind |
-| **Yard** | Clear the debris: **750** | Breacher wall weapon, Iron Hide, Fleet Foot |
-| **Lab** | Clear the debris: **1000** | Viper wall weapon, Rapid Fire, the Forge, the **power switch** |
-| **Starlight Galleria** | Clear the debris in the bunker's east wall: **1250** | An abandoned mall: escalators up to an upper deck, grind rails, a funbox, a dry fountain, and a mystery crate spot on the deck |
+| **Bunker** | Starting room | Ranger and Kestrel wall weapons, Second Wind |
+| **Yard** | Debris in the bunker's south wall: **750** | Breacher wall weapon, Iron Hide |
+| **Lab** | Debris in the yard's east wall: **1000** | Viper wall weapon, the Forge, the **power switch** |
+| **Starlight Galleria** | Debris in the bunker's east wall: **1250** | An abandoned mall: escalators up to an upper deck, grind rails, a funbox, a dry fountain, and a mystery crate spot on the deck |
+| **Spin City Records** | Shutter in the mall's south wall: **750** | Rapid Fire |
+| **Kickflip Kicks** | Shutter in the mall's south wall: **750** | Fleet Foot |
+| **Pretzel Palace** | Shutter in the mall's south wall: **750** | Quick Hands |
+| **Hollow Creek High courtyard** | Debris in the yard's south wall: **1250** | Outdoors: a stair set with a handrail, a raised platform, planters, a ledge. Havoc LMG wall weapon and a mystery crate spot |
+| **The Backrooms** | Debris in the yard's west wall: **1500** | A maze of yellow wallpaper and buzzing lights. Zombies come out of its far corners once it's open. Longshot .50 wall weapon deep inside |
 
 Turn on the power in the lab. Most perks and the Forge don't work until you do.
+
+### Boarding up doorways
+
+Once you've opened a doorway, you can board it up to slow zombies down: stand in the doorway and **hold X** (keyboard **F**) for a second. It costs **300**. Zombies tear the boards down over time, just like windows, and you can hold **X** to rebuild them for points. You can still shoot through the boards.
 
 ### Earning points
 
@@ -76,12 +85,14 @@ Walk up to a weapon outline on a wall and press **X** (keyboard **F**). Buying a
 | Kestrel SMG | 1000 | Bunker | Fast automatic |
 | Breacher 12g | 1200 | Yard | Shotgun |
 | Viper AR | 1400 | Lab | Automatic rifle, shots go through one zombie |
+| Havoc LMG | 2500 | Courtyard | Machine gun with a 100-round belt |
+| Longshot .50 | 2500 | Backrooms | Scoped sniper rifle, pierces several zombies |
 
 Ammo for an upgraded (Forged) version of a wall weapon costs 4500.
 
 ### Mystery crate: 950
 
-Gives a random weapon you don't already have. Press **X** to take it before it disappears (10 seconds). The crate starts in one of four spots (bunker, yard, lab or the Galleria deck), and after a few uses it may move: you get your points back and it reappears in another spot (look for its light beam).
+Gives a random weapon you don't already have. Press **X** to take it before it disappears (10 seconds). The crate starts in one of five spots (bunker, yard, lab, the Galleria deck or the courtyard), and after a few uses it may move: you get your points back and it reappears in another spot (look for its light beam).
 
 | Weapon | Type |
 |---|---|
@@ -103,13 +114,13 @@ P9 Hellfire (explosive rounds), R-14 Reaper, Kestrel Talon, Breacher Maw, Viper 
 
 Drink up to **4** perks. You lose all of them if you go down.
 
-| Perk | Cost | Needs power | Effect |
-|---|---|---|---|
-| Iron Hide | 2500 | Yes | Health goes from 150 to 250 |
-| Quick Hands | 3000 | Yes | Reload twice as fast |
-| Second Wind | 1500 (500 solo) | No | Revive teammates twice as fast. Playing solo, you get back up by yourself (3 times per game) |
-| Rapid Fire | 2000 | Yes | Fire about a third faster |
-| Fleet Foot | 2000 | Yes | Move 15% faster |
+| Perk | Cost | Where | Needs power | Effect |
+|---|---|---|---|---|
+| Iron Hide | 2500 | Yard | Yes | Health goes from 150 to 250 |
+| Quick Hands | 3000 | Pretzel Palace | Yes | Reload twice as fast |
+| Second Wind | 1500 (500 solo) | Bunker | No | Revive teammates twice as fast. Playing solo, you get back up by yourself (3 times per game) |
+| Rapid Fire | 2000 | Spin City Records | Yes | Fire about a third faster |
+| Fleet Foot | 2000 | Kickflip Kicks | Yes | Move 15% faster |
 
 There's no armor in the game. Iron Hide is the way to take more hits, and your health regenerates when you avoid damage for a few seconds.
 
