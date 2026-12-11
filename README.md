@@ -84,7 +84,7 @@ Once you've opened a doorway, you can board it up to slow zombies down: stand in
 An armored buggy with a machine-gun turret, parked at the Gatehouse.
 
 - Walk up and press **X** (keyboard **F**). Come up to the **back** to man the turret (no driver needed), or anywhere else to **drive**. If that seat's taken you get the other one. Press **X** again to get out.
-- **Driving:** left stick (keyboard **WASD**) forward/back and steer. The right stick looks around the cab.
+- **Driving:** left stick (keyboard **WASD**) forward/back and steer. The camera follows from behind the buggy; the right stick swings it around. Headlights come on while you drive.
 - **Turret:** aim with the right stick (mouse) and fire with **RT** (left mouse). It never runs out of ammo.
 - Zombies hit at speed are flattened, and the driver gets the points.
 - It stays in the canyon. If it flips over, it rights itself once it stops.
