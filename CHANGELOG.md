@@ -1,5 +1,10 @@
 # Changelog
 
+## Build 14
+- New rooms: Spin City Records, Kickflip Kicks and Pretzel Palace (750 each, off the mall), the Hollow Creek High courtyard (1250, off the yard) and the backrooms maze (1500, off the yard)
+- Perks and wall weapons spread across the map: Rapid Fire, Fleet Foot and Quick Hands moved into the shops; new Havoc LMG (courtyard) and Longshot .50 (backrooms) wall buys
+- Opened doorways can be boarded up (hold X, 300); zombies tear the boards down and you can rebuild them
+
 ## Build 13
 - New area: the Starlight Galleria, an abandoned mall off the bunker's east wall (door 1250) with escalators to an upper deck, grind rails, a funbox and a new mystery crate spot
 
