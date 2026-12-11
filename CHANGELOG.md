@@ -1,5 +1,8 @@
 # Changelog
 
+## Build 13
+- New area: the Starlight Galleria, an abandoned mall off the bunker's east wall (door 1250) with escalators to an upper deck, grind rails, a funbox and a new mystery crate spot
+
 ## Build 12
 - Players look like soldiers in their colour instead of capsules, with walking legs, aiming arms and a downed pose
 
