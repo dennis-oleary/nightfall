@@ -25,13 +25,13 @@ Works on every NVIDIA Shield TV model, including the 2019 tube-shaped Shield TV.
 ### 3. Download and install the game
 
 1. Open **Downloader**. Allow it access to files if it asks.
-2. In the address box, type this link and press **Go**:
+2. In the address box, type this and press **Go**:
 
    ```
-   https://github.com/dennis-oleary/nightfall/releases/latest/download/NightfallOutpost.apk
+   dennis-oleary.github.io/nightfall
    ```
 
-   The link is case-sensitive (capital **N** and **O** in `NightfallOutpost`). Easier: type just `github.com/dennis-oleary/nightfall` to open this page in Downloader's browser, scroll down and select the **NightfallOutpost.apk** link.
+   The download starts by itself after a second. If it doesn't, select **Download the game** on the page.
 3. The download is about **150 MB**. When it finishes, select **Install**, then **Done**.
 4. If you see **Blocked by Play Protect**, select **More details** > **Install anyway**. Google shows this for apps that don't come from the Play Store.
 5. Optional: in Downloader, choose **Delete** to remove the installer file and free up space.
