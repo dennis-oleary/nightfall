@@ -176,7 +176,9 @@ Tailscale is a free app that links the two Shields over the internet, with no ro
 
 - Each player has their own full screen. Split screen is only for players in the same room.
 - **START** opens the pause menu, but the game keeps going for the other player.
-- If either player leaves or the connection drops, both go back to the title screen with a message.
+- If the **joining** player's connection drops, their game keeps trying to get back in for 30 seconds. If their game closed, they can open it again and press **RB** / **A** to rejoin the same match with their points, weapons and perks. Meanwhile the host keeps playing.
+- The match lives on the **host's** Shield, so the host should stay in the game: pressing Home can let Android close it, which ends the match for both players. Check Tailscale before you start.
+- If the host leaves, both players go back to the title screen with a message.
 
 ### If it won't connect
 
