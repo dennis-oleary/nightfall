@@ -227,6 +227,8 @@ Each player's controls are saved on their Shield. Change them on the title scree
 
 On a keyboard: arrow keys up/down change sensitivity and **I** inverts look.
 
+**Sharp picture** (pause menu, **X** / keyboard **G**): renders the 3D view at your TV or screen's full resolution for a crisper image. It's on by default on Mac and PC and off on the Shield, where it can cost smoothness. Try turning it on and keep it if the game still runs well.
+
 **PlayStation controllers** work too. A = Cross, B = Circle, X = Square, Y = Triangle, LB/RB = L1/R1, LT/RT = L2/R2, START = Options.
 
 ## Updates
