@@ -2,7 +2,7 @@
 
 # Nightfall: Outpost
 
-Builds of Nightfall: Outpost for Android TV (NVIDIA Shield).
+Builds of Nightfall: Outpost for Android TV (NVIDIA Shield) and Mac.
 
 ![Gameplay](images/gameplay.png)
 
@@ -39,6 +39,20 @@ Works on every NVIDIA Shield TV model, including the 2019 tube-shaped Shield TV.
 ### 4. Play
 
 Find **Nightfall: Outpost** in your apps row (or **Settings** > **Apps** if your home screen doesn't show it) and launch it. Connect a controller and press **A** to join.
+
+## Installation (Mac)
+
+1. On the Mac, open **dennis-oleary.github.io/nightfall** in a browser. The Mac download starts by itself (about 60 MB). If it doesn't, choose **Download for Mac**.
+2. Open the downloaded zip and drag **Nightfall- Outpost** into your **Applications** folder.
+3. The first time, macOS blocks it because it isn't from the App Store or a registered developer:
+   - Right-click (or Control-click) the app and choose **Open**, then **Open** again.
+   - On newer macOS, if there's no Open button: go to **System Settings** > **Privacy & Security**, scroll down and click **Open Anyway** next to Nightfall.
+   - If macOS says the app **"is damaged"**, open **Terminal** and run `xattr -dr com.apple.quarantine "/Applications/Nightfall- Outpost.app"`, then open it again.
+4. After that it opens normally.
+
+**Controls on a Mac:** keyboard and mouse (WASD to move, mouse to aim, left click to fire, **F** to use, **R** to reload), or an Xbox or PlayStation controller. **F11** toggles fullscreen.
+
+The Mac version updates itself like the Shield version. When a new app version is needed, the game shows the download page; download it again and replace the old app. Online co-op with a Shield works the same way (install Tailscale on the Mac too).
 
 ## How to play
 
