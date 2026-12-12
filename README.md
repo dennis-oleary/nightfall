@@ -2,7 +2,7 @@
 
 # Nightfall: Outpost
 
-Builds of Nightfall: Outpost for Android TV (NVIDIA Shield) and Mac.
+Builds of Nightfall: Outpost for Android TV (NVIDIA Shield), Mac and Windows PC.
 
 ![Gameplay](images/gameplay.png)
 
@@ -53,6 +53,17 @@ Find **Nightfall: Outpost** in your apps row (or **Settings** > **Apps** if your
 **Controls on a Mac:** keyboard and mouse (WASD to move, mouse to aim, left click to fire, **F** to use, **R** to reload), or an Xbox or PlayStation controller. **F11** toggles fullscreen.
 
 The Mac version updates itself like the Shield version. When a new app version is needed, the game shows the download page; download it again and replace the old app. Online co-op with a Shield works the same way (install Tailscale on the Mac too).
+
+## Installation (Windows PC)
+
+1. On the PC, open **dennis-oleary.github.io/nightfall** in a browser. The Windows download starts by itself (about 40 MB). If it doesn't, choose **Download for Windows PC**.
+2. Open the downloaded zip and drag **NightfallOutpost.exe** somewhere handy, like a **Games** folder or your Desktop.
+3. Double-click it. The first time, Windows may show **"Windows protected your PC"** because the game isn't from a registered publisher: click **More info**, then **Run anyway**.
+4. If you host online games from the PC, Windows asks once whether to let the game through the firewall: choose **Allow**.
+
+**Controls on PC:** keyboard and mouse (WASD to move, mouse to aim, left click to fire, **F** to use, **R** to reload), or an Xbox or PlayStation controller. **F11** toggles fullscreen.
+
+It updates itself like the other versions. Online co-op with a Shield, Mac or another PC works the same way (install Tailscale on the PC too).
 
 ## How to play
 
