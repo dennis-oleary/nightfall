@@ -1,5 +1,8 @@
 # Changelog
 
+## Build 23
+- Windows PC version: download it from dennis-oleary.github.io/nightfall on a PC
+
 ## Build 22
 - Sharp picture setting in the pause menu (X / G): renders at the TV or screen's full resolution. On by default on Mac and PC, off by default on the Shield; turn it on for a crisper image if the game still runs smoothly
 
