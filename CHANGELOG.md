@@ -1,5 +1,8 @@
 # Changelog
 
+## Build 25
+- Pausing online now freezes the match for both players and shows who paused. Removed the giant dark slab over the mall escalator and the one cutting through the school courtyard (distant mountains poking into the map).
+
 ## Build 24
 - Pausing online keeps zombies off you. Ammo counter turns red when the reserve is low, and an Out of ammo hint shows where to refill. After bleeding out you watch your teammate over the shoulder.
 
