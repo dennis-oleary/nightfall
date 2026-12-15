@@ -1,5 +1,8 @@
 # Changelog
 
+## Build 26
+- Fixed falling out of the world in the canyon (sealed the cliff edges). If anyone ever falls out of the map, the game now puts them back where they last stood. Quitting from the pause menu now saves your score. After game over, your partner sees 'The host ended the session' instead of a connection error.
+
 ## Build 25
 - Pausing online now freezes the match for both players and shows who paused. Removed the giant dark slab over the mall escalator and the one cutting through the school courtyard (distant mountains poking into the map).
 
